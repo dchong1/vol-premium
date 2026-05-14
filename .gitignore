@@ -1,0 +1,6 @@
+.venv/
+.mplconfig/
+__pycache__/
+*.pyc
+data/*.csv
+data/plots/

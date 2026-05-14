@@ -1,0 +1,2 @@
+Columns: date, adj_close, iv_decimal
+iv_decimal from VIX/100 unless data/iv_series.csv supplied.
